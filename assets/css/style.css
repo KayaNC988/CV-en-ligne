@@ -147,7 +147,9 @@ gap: 20px;
     padding-bottom: 8px;
 }
 .section-right{
-    padding: 12px 0;
+    padding: 10px;
+    position: relative;
+    transition: 0.3s;
 
 }
 
@@ -160,7 +162,8 @@ gap: 20px;
 .section-right p{
     margin: 3px;
     font-size: 14px;
-    color: #555;
+    font-weight: 400;
+    
 }
 .date{
     font-size: 14px;
@@ -169,7 +172,19 @@ gap: 20px;
 }
 
 
+.section-right:hover{
+    background-color: #555;
+}
 
+.section-right:hover::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background-color: #17abb3;
+}
 /* Pied de page */
 footer {
     background-color: #17abb3;
