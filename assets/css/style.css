@@ -1,0 +1,195 @@
+/* Général */
+
+    @font-face {
+        font-family:Raleway ;
+        src: url(../fonts/Raleway-Italic-VariableFont_wght.woff);
+    }
+body {
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+.h1,
+.h2,
+.h3{
+    @font-face {
+        font-family: Lato;
+        src: url(../fonts/assets/fonts/Lato-Bold.woff);
+    }
+}
+
+.cv-container{
+    max-width: 1160px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+/* En tête */
+.header-content {
+    background-color: #17abb3;
+    color: #ffffff;
+    display: flex;
+    padding: 25px;
+    align-items: center;
+    gap: 20px;
+}
+
+.photo-profil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    display: block;
+    margin-left: 95px;
+}
+
+.info-container{
+    display: block;
+    margin-left: 120px;
+}
+.info-container h1{
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 3px;
+}
+
+.info-container h2{
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: 300;
+}
+
+.coordonnees{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 20px;
+    margin-left: 20px;
+}
+.coordonnees span{
+    display: block ruby;
+    text-decoration: none;
+    font-weight: 100;
+    font-size: 1rem;
+    gap: 5px;
+}
+.coordonnees i{
+    font-size: 1.2rem;
+}
+.coordonnees a{
+    color: white;
+    margin: 0 10px;
+    font-size: 1.3em;
+    text-decoration: none;
+}
+
+.coordonnees a:hover{
+    color: #ffcc00;
+}
+/* Mise en page principale */
+main {
+display: grid;
+grid-template-columns: 30% 70%;
+gap: 20px;
+}
+
+/* colonne de gauche */
+
+.colonne-gauche {
+    background-color: #e3e3e3;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+
+.colonne-gauche h3 {
+    color: #17abb3;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid grey;
+    padding-bottom: 8px;
+}
+.competences ul,
+.langues ul{
+    display: flex;
+    flex-direction: column;
+    list-style-type: none;
+    padding: 0;
+}
+
+.qualites ul,
+.interets ul{
+      display:flex;
+      flex-direction: column;
+      padding: 0;
+    }
+.qualites li,
+.interets li{
+    list-style-type: square;
+    padding-left: 5px;
+}    
+
+.competences li span {
+    color: #17abb3;
+    float: right;
+}
+/* colonne de droite */
+.colonne-droite {
+    background-color: #ffffff;
+    padding: 20px 30px;
+    box-sizing: border-box;
+}
+.colonne-droite h3{
+     color: #17abb3;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid grey;
+    padding-bottom: 8px;
+}
+.section-right{
+    padding: 12px 0;
+
+}
+
+.section-right strong{
+    font-size: 15px;
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.section-right p{
+    margin: 3px;
+    font-size: 14px;
+    color: #555;
+}
+.date{
+    font-size: 14px;
+    color: #17abb3;
+    float: right;
+}
+
+
+
+/* Pied de page */
+footer {
+    background-color: #17abb3;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 0;
+}
+
+footer .socials a {
+    color: white;
+    margin: 0 10px;
+    font-size: 1.3em;
+    text-decoration: none;
+}
+
+footer .socials a:hover {
+    color: #ffcc00;
+}
+footer .p{
+    align-items: center;
+}
