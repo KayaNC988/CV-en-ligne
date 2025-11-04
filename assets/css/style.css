@@ -21,7 +21,6 @@ body {
 .cv-container{
     max-width: 1160px;
     background-color: #ffffff;
-    border-radius: 10px;
     overflow: hidden;
     margin: 0 auto;
 }
@@ -43,6 +42,11 @@ body {
     object-fit: cover;
     display: block;
     margin-left: 95px;
+    transition: transform .3s ease;
+    cursor: zoom-in;
+}
+.photo-profil:hover{
+    transform: scale(1.05);
 }
 
 .info-container{
@@ -85,7 +89,7 @@ body {
 }
 
 .coordonnees a:hover{
-    color: #ffcc00;
+    color: #333333;
 }
 /* Mise en page principale */
 main {
@@ -146,14 +150,26 @@ gap: 20px;
     border-bottom: 1px solid grey;
     padding-bottom: 8px;
 }
-.section-right{
+.profil{
     padding: 10px;
     position: relative;
     transition: 0.3s;
 
 }
 
-.section-right strong{
+.profil p{
+    text-indent: 1.2em;
+}
+
+.section-right{
+    position: relative;
+    padding: 10px 12px 10px 20px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+
+}
+
+.section-right h4{
     font-size: 15px;
     margin: 0;
     font-weight: 700;
@@ -203,7 +219,15 @@ footer .socials a {
 }
 
 footer .socials a:hover {
-    color: #ffcc00;
+    color: #333333;
+}
+.socials i{
+    transition: opacity .2s ease;
+}
+
+.socials i:hover{
+    opacity: 0.6;
+    cursor: pointer;
 }
 footer .p{
     align-items: center;
